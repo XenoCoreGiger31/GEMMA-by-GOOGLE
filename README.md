@@ -19,6 +19,8 @@ https://github.com/user-attachments/assets/ba467fae-a4c9-4f63-b2e6-3fc30fb023f3
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen)
 [![GEMMA-by-GOOGLE MCP server](https://glama.ai/mcp/servers/XenoCoreGiger31/GEMMA-by-GOOGLE/badges/score.svg)](https://glama.ai/mcp/servers/XenoCoreGiger31/GEMMA-by-GOOGLE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xenocoregiger31-gemma-by-google-0673dfe2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xenocoregiger31-gemma-by-google-0673dfe2)
+
 </div>
 
 ---
